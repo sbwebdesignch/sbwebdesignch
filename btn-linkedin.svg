@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="72" viewBox="0 0 240 72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<style>
+.f { opacity: 0; animation: up .8s cubic-bezier(.2,.7,.2,1) forwards; }
+@keyframes up { from { opacity: 0; transform: translateY(8px) } to { opacity: 1; transform: none } }
+</style>
+<rect width="240" height="72" rx="10" fill="#0a0a0a"/>
+<rect x="0.5" y="0.5" width="239" height="71" rx="10" fill="none" stroke="#222222"/>
+<text x="24" y="31" font-size="11" fill="#8a8a8a" letter-spacing="2.5">LINKEDIN</text><text x="24" y="53" font-size="15" fill="#ffffff" font-weight="600">S&amp;B Webdesigns</text><path d="M212 35.0 l8 -8 M214 27.0 h6 v6" stroke="#cfcfcf" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+</svg>
