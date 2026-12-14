@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1303" height="468" viewBox="0 0 1303 468" font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace">
+<style>
+.a { font-size: 9.2px; fill: #c5a75c; white-space: pre; opacity: 0; animation: in .25s ease-out forwards; }
+.i { font-size: 15px; fill: #e9e4d8; white-space: pre; opacity: 0; animation: slide .35s ease-out forwards; }
+.k { fill: #c5a75c; font-weight: 700; }
+.d { fill: #6d6758; }
+.t { fill: #c5a75c; font-weight: 700; }
+.q { font-style: italic; fill: #f5f1e6; }
+.cur { fill: #c5a75c; opacity: 0; animation: blink 1s steps(1) infinite; }
+@keyframes in { from { opacity: 0 } to { opacity: 1 } }
+@keyframes slide { from { opacity: 0; transform: translateX(-8px) } to { opacity: 1; transform: none } }
+@keyframes blink { 0% { opacity: 1 } 50% { opacity: 0 } }
+</style>
+<rect width="1303" height="468" rx="14" fill="#0d0c0a"/>
+<rect x="0.5" y="0.5" width="1302" height="467" rx="14" fill="none" stroke="#2b2820"/>
+
+<text class="a" x="30" y="64.0" xml:space="preserve" style="animation-delay:0.00s">                                                                                        onshZZh</text>
+<text class="a" x="30" y="75.2" xml:space="preserve" style="animation-delay:0.07s">                           !vijtz++:;                                                cvvL|lcl,'lzcvlr</text>
+<text class="a" x="30" y="86.4" xml:space="preserve" style="animation-delay:0.14s">                      c|lr+ic=r*!''::rt                                           Ylzijt*+=jxvfz~r::*:rx</text>
+<text class="a" x="30" y="97.6" xml:space="preserve" style="animation-delay:0.21s">                     a:,-,+iclcli=:'';=cY                                       zcv!iYusunZkkksisl!,r*r,Zx</text>
+<text class="a" x="30" y="108.8" xml:space="preserve" style="animation-delay:0.28s">                    c::'*uwUqO#Q#O$%f*;;zC                                     no;!iJpOW@WW@O#q$hc=vilr!LZ</text>
+<text class="a" x="30" y="120.0" xml:space="preserve" style="animation-delay:0.35s">                    |-;,JZdm8W@QQQ8&amp;Xo=*!|s                                    Zucfw$O8QQQQQQQQQQXz||=,'-roh</text>
+<text class="a" x="30" y="131.2" xml:space="preserve" style="animation-delay:0.42s">                    ,',=JZbmQ@QQQQ#mdhv~-'t                                    cLL%ad&amp;8QQQQQQQQQ#p$wL+,:::rZ%</text>
+<text class="a" x="30" y="142.4" xml:space="preserve" style="animation-delay:0.49s">                    ;-lfnCnoYCXQQwYuCsvl..iz                                     xsuU&amp;8QWp%ohka$bwwws~'.-'|Ux</text>
+<text class="a" x="30" y="153.6" xml:space="preserve" style="animation-delay:0.56s">                    z!J%kCfloZ%mUonvCnns'.Jh                                   rs=+||tZ&amp;wuii!vtYZkCJi|cjJizo</text>
+<text class="a" x="30" y="164.8" xml:space="preserve" style="animation-delay:0.63s">                   jhnChadqmpboq$o$ba%kn;jh                                    UCl+i+|uwokJn%%awq$Zntwd0mXau</text>
+<text class="a" x="30" y="176.0" xml:space="preserve" style="animation-delay:0.70s">                   jwZCoZd#WQbC$w%&amp;0&amp;bwoX%h                                    f$tzzLhb%hwUab&amp;#QmX%YfOOpOa%t</text>
+<text class="a" x="30" y="187.2" xml:space="preserve" style="animation-delay:0.77s">                    n%Cuh$#Q0dO8Oa00mXok$wY                                      LfsfZZnoUW@QQQQqXojnd&amp;qZov</text>
+<text class="a" x="30" y="198.4" xml:space="preserve" style="animation-delay:0.84s">                      sC%UmboJuuCJhd$hY$Zn                                       !tjzxwbZd&amp;@QQQQbaoitkCuJ</text>
+<text class="a" x="30" y="209.6" xml:space="preserve" style="animation-delay:0.91s">                      ~ts%Up&amp;8800pXXkCf                                           cL*!+=vjnbWQO&amp;$ZuLxssx</text>
+<text class="a" x="30" y="220.8" xml:space="preserve" style="animation-delay:0.98s">                     ~~iYJYnX&amp;QW#bhYL:~                                           rfjtYowp0Q#&amp;qUahzYwsu</text>
+<text class="a" x="30" y="232.0" xml:space="preserve" style="animation-delay:1.05s">                    ;'+ro$dUhuCCYjJu!'.-*                                          lJkbm#88#pwsxCChoxLJtv*</text>
+<text class="a" x="30" y="243.2" xml:space="preserve" style="animation-delay:1.12s">                    !~+=Ld0#OO#WdYhs:.'~iY                                           jYC%khh%ZZntiLttjijJwz</text>
+<text class="a" x="30" y="254.4" xml:space="preserve" style="animation-delay:1.19s">                 'r*!~-:ln&amp;88Q#OXhhj*;!u                                           *;,,|ZppUwJtitxJsfJxtfuZc</text>
+<text class="a" x="30" y="265.6" xml:space="preserve" style="animation-delay:1.26s">             ;|r***~!~:,,!LXOOOq$auj**c+=+                                        rL=!LbCqqizztJCYuYYJsJYJok%=</text>
+<text class="a" x="30" y="276.8" xml:space="preserve" style="animation-delay:1.33s">        ;lLzcvvlv++!~;:::,'~LZO#QXw*+=r'!c++|*li                                  :lr+O@WWzvvJJsJCsCsCoo%nokhXaj</text>
+<text class="a" x="30" y="288.0" xml:space="preserve" style="animation-delay:1.40s">      |xjziLiLvc+||***!!~,,::!oWQQxr~:;:,=r!+,-|vcL                                ;+i@WpLvLxxfJJYYYhounowkakZad$wi</text>
+<text class="a" x="30" y="299.2" xml:space="preserve" style="animation-delay:1.47s">     xjzzivLv||cL+||l+!rr!*!!!*tWw!,,~;~r=!:*~.!|,rzj                              ,rL&amp;tLjjjfsJJCCookowUhaZaZZwuwXddY</text>
+<text class="a" x="30" y="310.4" xml:space="preserve" style="animation-delay:1.54s">   ifjL|c||+lLzllic!|c||+*++l|r*i$~!;**!*rr*~=-:=~;+|Ji                           ,l;kLzxxtjfYxohkZXk$k%UUhkXX%oYCnwp$j</text>
+<text class="a" x="30" y="321.6" xml:space="preserve" style="animation-delay:1.61s">   Yxzivcc|+cvcL!lir*vi|c==l=+r+*fcr!***!!!+!r+:~**!|lLJ                        liiv+xsjfxCnnnZwnuhZUbUaw%hZZuh%%kuCCZXh</text>
+<text class="a" x="30" y="332.8" xml:space="preserve" style="animation-delay:1.68s">  xJfjcivLclll=vr=il!=tcc|==|+*|rtt*+|=+rr!rr*c*~;;!;r|fx                      LzjJ+sxsJJYuCuanfnnh$XZZwwXUwwwwhYXJJYs$UZ</text>
+<text class="a" x="30" y="344.0" xml:space="preserve" style="animation-delay:1.75s">  sfLLviLclvil|l=;lc=rvvclc=+|=++=slr+r*r|=r++r+:::!*~!ct                     vzxxxxtjJfCCn%ZfxnXUUUb$UkUUaZZhowhouJJnoUX</text>
+<text class="a" x="30" y="355.2" xml:space="preserve" style="animation-delay:1.82s">  zjtcl|l|ll|lc=rr;=!!cvr|r*i|+++czl|==+=+rr!*;*:::;~;;rLx                    fsfilxxsJxsuChcsuUwwZaakXpqaZwZobkuuxYYjhXZY</text>
+<text class="a" x="30" y="366.4" xml:space="preserve" style="animation-delay:1.89s">  CvLLiLicc|+r*+lr:r!+v==|l|lc|+*ll====+r+;!|r:,:rlrYl:;=vf                  LYsx~itxYJzno%s|uoCXohUkZXUXZZwwZZkuunJsJYha%</text>
+<text class="a" x="30" y="377.6" xml:space="preserve" style="animation-delay:1.96s">  oiiiLviillcii|=r!;,+c+=||=+r=*;~|~rr+=*rr*rr;,Lpwaqwv,:;!zc               |LYfxxtYssuCYun+sjuhwZhwbpawnwwXaknhk%JssftXX%</text>
+<text class="a" x="30" y="388.8" xml:space="preserve" style="animation-delay:2.03s">  oCLvvvciiLLviiic+r:rr==l==+++r+r+;!***rr*~;~;jOq0Q0m=,~,,~=t             cLcfffJsxuunCYsxlthsowUUwZX$$$baZnXko%CCsssnXX%</text>
+<text class="a" x="30" y="400.0" xml:space="preserve" style="animation-delay:2.10s">  J%ticvvv|izficvLzc+l=|+||||+|=*r*+!*r!!;~~:*Lq$m08QJax,;~;!rj           uZuLjjzJJfCxuxuftJC%%UU$XX$$XqUZ%wnhn%JnJjn%oUwu</text>
+<text class="a" x="30" y="411.2" xml:space="preserve" style="animation-delay:2.17s">   ostvlviccviztjztzc=+r*==++;;r+!*r!:~!;:~:~!Upq0&amp;OtfCl+;~;:::c        C$oxmdjLzLfJCfxjsYkhw$a$$$$$bbZ$kXUwZhhonCuxjxt$hJ</text>
+<text class="i" x="753.4399999999999" y="55.0" xml:space="preserve" style="animation-delay:2.44s"><tspan class="t">sbwebdesign@github</tspan></text>
+<text class="i" x="753.4399999999999" y="76.0" xml:space="preserve" style="animation-delay:2.56s"><tspan class="d">--------------------------------------</tspan></text>
+<text class="i" x="753.4399999999999" y="97.0" xml:space="preserve" style="animation-delay:2.68s"><tspan class="k">Firma:</tspan><tspan class="d"> ..... </tspan>S&amp;B Webdesigns</text>
+<text class="i" x="753.4399999999999" y="118.0" xml:space="preserve" style="animation-delay:2.80s"><tspan class="k">Standort:</tspan><tspan class="d"> .. </tspan>Schweiz</text>
+<text class="i" x="753.4399999999999" y="139.0" xml:space="preserve" style="animation-delay:2.92s"><tspan class="k">Fokus:</tspan><tspan class="d"> ..... </tspan>Webdevelopment &amp; Design</text>
+<text class="i" x="753.4399999999999" y="160.0" xml:space="preserve" style="animation-delay:3.04s"><tspan class="k">Für:</tspan><tspan class="d"> ....... </tspan>Unternehmen &amp; Selbstständige</text>
+<text class="i" x="753.4399999999999" y="181.0" xml:space="preserve" style="animation-delay:3.16s"><tspan class="k">Werte:</tspan><tspan class="d"> ..... </tspan>individuell · persönlich · zuverlässig</text>
+<text class="i" x="753.4399999999999" y="223.0" xml:space="preserve" style="animation-delay:3.40s"><tspan class="d">- Kontakt ----------------------------</tspan></text>
+<text class="i" x="753.4399999999999" y="244.0" xml:space="preserve" style="animation-delay:3.52s"><tspan class="k">Website:</tspan><tspan class="d"> ... </tspan>sbwebdesign.ch</text>
+<text class="i" x="753.4399999999999" y="265.0" xml:space="preserve" style="animation-delay:3.64s"><tspan class="k">E-Mail:</tspan><tspan class="d"> .... </tspan>info@sbwebdesign.ch</text>
+<text class="i" x="753.4399999999999" y="286.0" xml:space="preserve" style="animation-delay:3.76s"><tspan class="k">Instagram:</tspan><tspan class="d"> .. </tspan>@sbwebdesign_ch</text>
+<text class="i" x="753.4399999999999" y="307.0" xml:space="preserve" style="animation-delay:3.88s"><tspan class="k">LinkedIn:</tspan><tspan class="d"> .. </tspan>S&amp;B Webdesigns</text>
+<text class="i" x="753.4399999999999" y="349.0" xml:space="preserve" style="animation-delay:4.12s"><tspan class="d">- Mission ----------------------------</tspan></text>
+<text class="i" x="753.4399999999999" y="370.0" xml:space="preserve" style="animation-delay:4.24s"><tspan class="q">„Wir machen aus Besuchern Kunden."</tspan></text>
+<rect class="i" style="animation-delay:4.48s;fill:#0d0c0a" x="753.4399999999999" y="399.0" width="26" height="16" stroke="#3a362c"/>
+<rect class="i" style="animation-delay:4.48s;fill:#2b2820" x="783.4399999999999" y="399.0" width="26" height="16" stroke="#3a362c"/>
+<rect class="i" style="animation-delay:4.48s;fill:#6d6758" x="813.4399999999999" y="399.0" width="26" height="16" stroke="#3a362c"/>
+<rect class="i" style="animation-delay:4.48s;fill:#c5a75c" x="843.4399999999999" y="399.0" width="26" height="16" stroke="#3a362c"/>
+<rect class="i" style="animation-delay:4.48s;fill:#e3cf98" x="873.4399999999999" y="399.0" width="26" height="16" stroke="#3a362c"/>
+<rect class="i" style="animation-delay:4.48s;fill:#f5f1e6" x="903.4399999999999" y="399.0" width="26" height="16" stroke="#3a362c"/>
+<rect class="cur" style="animation-delay:4.48s" x="941.4399999999999" y="399.0" width="9" height="16"/>
+</svg>
