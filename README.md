@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/banner.png" alt="sbwebdesign – Webdevelopment & Design" width="100%">
+  <img src="banner.png" alt="sbwebdesign – Webdevelopment & Design" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/team-ascii.svg" alt="Das Team von sbwebdesign" width="100%">
+  <img src="team-ascii.svg" alt="Das Team von sbwebdesign" width="100%">
 </p>
 
 <p align="center">
